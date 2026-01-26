@@ -107,7 +107,6 @@ class ActorListAPIView(generics.ListAPIView):
     queryset = Actor.objects.all()
     serializer_class = ActorListSerializer
 
-
 class ActorDetailAPIView(generics.RetrieveAPIView):
     queryset = Actor.objects.all()
     serializer_class = ActorDetailSerializer
